@@ -13,3 +13,5 @@ pyhf==0.7.6
 tqdm
 tables
 ipykernel
+fsspec
+fsspec-xrootd   # root:// URLs in core.io (needs the XRootD python bindings)
